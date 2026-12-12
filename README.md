@@ -1,1 +1,0 @@
-# AT-store-.ipa-file-sign
